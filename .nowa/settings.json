@@ -1,0 +1,11 @@
+{
+    "version": "3.7.3",
+    "app": {
+        "name": "skillsync",
+        "bundleId": "com.example.skillsync"
+    },
+    "main": {},
+    "experimental": {
+        "load_packages": true
+    }
+}
